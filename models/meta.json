@@ -1,0 +1,5 @@
+{
+  "model": "wav2vec2_logreg",
+  "threshold": 0.5809709429740906,
+  "seed": 1337
+}
